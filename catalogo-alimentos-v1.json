@@ -122,7 +122,12 @@
       "fat": 10,
       "fiber": 0,
       "state": "Producto comercial; verificar etiqueta",
-      "source": "Estimación orientativa; reemplazar por rótulo de marca"
+      "source": "Estimación orientativa; reemplazar por rótulo de marca",
+      "pieceLabel": "feta",
+      "pieceQty": 25,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 25
     },
     {
       "name": "Queso cremoso",
@@ -135,7 +140,12 @@
       "fat": 24,
       "fiber": 0,
       "state": "Producto comercial; varía por marca",
-      "source": "Estimación orientativa; verificar rótulo"
+      "source": "Estimación orientativa; verificar rótulo",
+      "pieceLabel": "feta",
+      "pieceQty": 30,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 30
     },
     {
       "name": "Queso untable descremado",
@@ -148,7 +158,12 @@
       "fat": 4,
       "fiber": 0,
       "state": "Producto comercial; varía por marca",
-      "source": "Estimación orientativa; verificar rótulo"
+      "source": "Estimación orientativa; verificar rótulo",
+      "pieceLabel": "cucharada",
+      "pieceQty": 20,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 20
     },
     {
       "name": "Avena arrollada, seca",
@@ -338,7 +353,12 @@
       "fat": 3.5,
       "fiber": 7,
       "state": "Listo para consumir; varía por marca",
-      "source": "USDA FoodData Central; verificar etiqueta"
+      "source": "USDA FoodData Central; verificar etiqueta",
+      "pieceLabel": "rodaja",
+      "pieceQty": 30,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 30
     },
     {
       "name": "Galletas de arroz sin sal",
@@ -351,7 +371,12 @@
       "fat": 2.8,
       "fiber": 4.2,
       "state": "Producto envasado",
-      "source": "SARA 2"
+      "source": "SARA 2",
+      "pieceLabel": "galleta",
+      "pieceQty": 9,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 9
     },
     {
       "name": "Papa, cruda",
@@ -364,7 +389,12 @@
       "fat": 0.1,
       "fiber": 2.1,
       "state": "Cruda, sin piel",
-      "source": "USDA FoodData Central"
+      "source": "USDA FoodData Central",
+      "pieceLabel": "papa mediana",
+      "pieceQty": 150,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 150
     },
     {
       "name": "Papa, hervida",
@@ -377,7 +407,12 @@
       "fat": 0.1,
       "fiber": 1.8,
       "state": "Hervida, sin piel",
-      "source": "USDA FoodData Central"
+      "source": "USDA FoodData Central",
+      "pieceLabel": "papa mediana",
+      "pieceQty": 150,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 150
     },
     {
       "name": "Batata, cruda",
@@ -390,7 +425,12 @@
       "fat": 0.1,
       "fiber": 2.5,
       "state": "Cruda",
-      "source": "SARA 2"
+      "source": "SARA 2",
+      "pieceLabel": "batata mediana",
+      "pieceQty": 180,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 180
     },
     {
       "name": "Batata, hervida",
@@ -403,7 +443,12 @@
       "fat": 0.2,
       "fiber": 2.5,
       "state": "Hervida",
-      "source": "SARA 2"
+      "source": "SARA 2",
+      "pieceLabel": "batata mediana",
+      "pieceQty": 180,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 180
     },
     {
       "name": "Pechuga de pollo sin piel, cruda",
@@ -676,7 +721,12 @@
       "fat": 0.5,
       "fiber": 4.5,
       "state": "Deshidratadas, sin semillas",
-      "source": "USDA FoodData Central"
+      "source": "USDA FoodData Central",
+      "pieceLabel": "cucharada",
+      "pieceQty": 10,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 10
     },
     {
       "name": "Pasas de uva rubias",
@@ -689,7 +739,12 @@
       "fat": 0.5,
       "fiber": 4,
       "state": "Deshidratadas, sin semillas",
-      "source": "USDA FoodData Central"
+      "source": "USDA FoodData Central",
+      "pieceLabel": "cucharada",
+      "pieceQty": 10,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 10
     },
     {
       "name": "Ciruelas pasas",
@@ -702,7 +757,12 @@
       "fat": 0.4,
       "fiber": 7.1,
       "state": "Deshidratadas, sin carozo",
-      "source": "USDA FoodData Central"
+      "source": "USDA FoodData Central",
+      "pieceLabel": "ciruela pasa",
+      "pieceQty": 9.5,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 9.5
     },
     {
       "name": "Dátiles secos",
@@ -715,7 +775,12 @@
       "fat": 0.4,
       "fiber": 8,
       "state": "Deshidratados, sin carozo",
-      "source": "USDA FoodData Central"
+      "source": "USDA FoodData Central",
+      "pieceLabel": "dátil",
+      "pieceQty": 24,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 24
     },
     {
       "name": "Damascos secos",
@@ -728,7 +793,12 @@
       "fat": 0.5,
       "fiber": 7.3,
       "state": "Deshidratados",
-      "source": "USDA FoodData Central"
+      "source": "USDA FoodData Central",
+      "pieceLabel": "damasco seco",
+      "pieceQty": 8,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 8
     },
     {
       "name": "Higos secos",
@@ -741,7 +811,12 @@
       "fat": 0.9,
       "fiber": 9.8,
       "state": "Deshidratados",
-      "source": "USDA FoodData Central"
+      "source": "USDA FoodData Central",
+      "pieceLabel": "higo seco",
+      "pieceQty": 20,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 20
     },
     {
       "name": "Arándanos deshidratados azucarados",
@@ -754,7 +829,12 @@
       "fat": 1.1,
       "fiber": 5.3,
       "state": "Deshidratados con azúcar agregada; marca variable",
-      "source": "USDA FoodData Central; verificar rótulo"
+      "source": "USDA FoodData Central; verificar rótulo",
+      "pieceLabel": "cucharada",
+      "pieceQty": 10,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 10
     },
     {
       "name": "Almendras",
@@ -767,7 +847,12 @@
       "fat": 49.9,
       "fiber": 12.5,
       "state": "Crudas",
-      "source": "USDA FoodData Central"
+      "source": "USDA FoodData Central",
+      "pieceLabel": "almendra",
+      "pieceQty": 1.2,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 1.2
     },
     {
       "name": "Nueces",
@@ -780,7 +865,12 @@
       "fat": 65.2,
       "fiber": 6.7,
       "state": "Crudas",
-      "source": "USDA FoodData Central"
+      "source": "USDA FoodData Central",
+      "pieceLabel": "nuez",
+      "pieceQty": 5,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 5
     },
     {
       "name": "Maní tostado sin sal",
@@ -793,7 +883,12 @@
       "fat": 49.7,
       "fiber": 8.4,
       "state": "Tostado sin sal",
-      "source": "USDA FoodData Central"
+      "source": "USDA FoodData Central",
+      "pieceLabel": "puñado",
+      "pieceQty": 30,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 30
     },
     {
       "name": "Semillas de chía",
@@ -863,7 +958,12 @@
       "fat": 0,
       "fiber": 0,
       "state": "Lista para consumir",
-      "source": "USDA FoodData Central"
+      "source": "USDA FoodData Central",
+      "pieceLabel": "cucharada",
+      "pieceQty": 21,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 21
     },
     {
       "name": "Dulce de leche",
@@ -876,7 +976,12 @@
       "fat": 7,
       "fiber": 0,
       "state": "Producto comercial; marca variable",
-      "source": "Estimación orientativa; usar rótulo de marca"
+      "source": "Estimación orientativa; usar rótulo de marca",
+      "pieceLabel": "cucharada",
+      "pieceQty": 20,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 20
     },
     {
       "name": "Mermelada común",
@@ -889,7 +994,12 @@
       "fat": 0.1,
       "fiber": 1,
       "state": "Producto comercial; sabor y marca variables",
-      "source": "Estimación orientativa; usar rótulo de marca"
+      "source": "Estimación orientativa; usar rótulo de marca",
+      "pieceLabel": "cucharada",
+      "pieceQty": 20,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 20
     },
     {
       "name": "Chocolate amargo 70-85% cacao",
@@ -902,7 +1012,12 @@
       "fat": 42.6,
       "fiber": 10.9,
       "state": "Producto comercial; porcentaje de cacao variable",
-      "source": "USDA FoodData Central; verificar etiqueta"
+      "source": "USDA FoodData Central; verificar etiqueta",
+      "pieceLabel": "cuadrado",
+      "pieceQty": 10,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 10
     },
     {
       "name": "Azúcar",
@@ -915,7 +1030,12 @@
       "fat": 0,
       "fiber": 0,
       "state": "Seca",
-      "source": "USDA FoodData Central"
+      "source": "USDA FoodData Central",
+      "pieceLabel": "cucharadita",
+      "pieceQty": 4,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 4
     },
     {
       "name": "Leche semidescremada",
@@ -928,7 +1048,12 @@
       "fat": 1.6,
       "fiber": 0,
       "state": "Líquida",
-      "source": "USDA; valor genérico"
+      "source": "USDA; valor genérico",
+      "pieceLabel": "vaso",
+      "pieceQty": 200,
+      "pieceBaseUnit": "ml",
+      "pieceUnit": "unidad",
+      "pieceWeightG": null
     },
     {
       "name": "Yogur griego natural entero",
@@ -941,7 +1066,12 @@
       "fat": 5,
       "fiber": 0,
       "state": "Listo para consumir",
-      "source": "USDA; genérico sin azúcar"
+      "source": "USDA; genérico sin azúcar",
+      "pieceLabel": "pote",
+      "pieceQty": 190,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 190
     },
     {
       "name": "Ricota magra",
@@ -954,7 +1084,12 @@
       "fat": 7.9,
       "fiber": 0,
       "state": "Lista para consumir",
-      "source": "USDA; genérico"
+      "source": "USDA; genérico",
+      "pieceLabel": "cucharada",
+      "pieceQty": 30,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 30
     },
     {
       "name": "Queso mozzarella",
@@ -967,7 +1102,12 @@
       "fat": 17.1,
       "fiber": 0,
       "state": "Producto comercial",
-      "source": "USDA; verificar rótulo"
+      "source": "USDA; verificar rótulo",
+      "pieceLabel": "feta",
+      "pieceQty": 25,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 25
     },
     {
       "name": "Queso parmesano rallado",
@@ -980,7 +1120,12 @@
       "fat": 29,
       "fiber": 0,
       "state": "Producto comercial",
-      "source": "USDA; verificar rótulo"
+      "source": "USDA; verificar rótulo",
+      "pieceLabel": "cucharada",
+      "pieceQty": 10,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 10
     },
     {
       "name": "Queso azul",
@@ -993,7 +1138,12 @@
       "fat": 28.7,
       "fiber": 0,
       "state": "Producto comercial",
-      "source": "USDA; verificar rótulo"
+      "source": "USDA; verificar rótulo",
+      "pieceLabel": "trozo",
+      "pieceQty": 30,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 30
     },
     {
       "name": "Pan francés tipo miñón",
@@ -1009,7 +1159,9 @@
       "source": "USDA; promedio pan blanco",
       "pieceUnit": "unidad",
       "pieceLabel": "miñón",
-      "pieceWeightG": 50
+      "pieceWeightG": 50,
+      "pieceQty": 50,
+      "pieceBaseUnit": "g"
     },
     {
       "name": "Pan de salvado",
@@ -1022,7 +1174,12 @@
       "fat": 3.5,
       "fiber": 6.5,
       "state": "Horneado",
-      "source": "USDA; promedio"
+      "source": "USDA; promedio",
+      "pieceLabel": "rodaja",
+      "pieceQty": 30,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 30
     },
     {
       "name": "Harina de trigo común",
@@ -1035,7 +1192,12 @@
       "fat": 1,
       "fiber": 2.7,
       "state": "Seca",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "taza",
+      "pieceQty": 120,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 120
     },
     {
       "name": "Harina integral de trigo",
@@ -1048,7 +1210,12 @@
       "fat": 2.5,
       "fiber": 10.7,
       "state": "Seca",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "taza",
+      "pieceQty": 120,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 120
     },
     {
       "name": "Papa al horno",
@@ -1061,7 +1228,12 @@
       "fat": 0.1,
       "fiber": 2.2,
       "state": "Cocida al horno",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "papa mediana",
+      "pieceQty": 150,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 150
     },
     {
       "name": "Choclo en granos hervido",
@@ -1074,7 +1246,12 @@
       "fat": 1.5,
       "fiber": 2.4,
       "state": "Cocido",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "taza",
+      "pieceQty": 160,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 160
     },
     {
       "name": "Arvejas hervidas",
@@ -1087,7 +1264,12 @@
       "fat": 0.2,
       "fiber": 5.5,
       "state": "Cocidas",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "taza",
+      "pieceQty": 160,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 160
     },
     {
       "name": "Carne vacuna nalga magra cocida",
@@ -1165,7 +1347,12 @@
       "fat": 0.1,
       "fiber": 1.6,
       "state": "Crudo, parte comestible",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "pomelo mediano",
+      "pieceQty": 230,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 230
     },
     {
       "name": "Ciruela fresca",
@@ -1178,7 +1365,12 @@
       "fat": 0.3,
       "fiber": 1.4,
       "state": "Cruda",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "ciruela",
+      "pieceQty": 65,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 65
     },
     {
       "name": "Mango",
@@ -1191,7 +1383,12 @@
       "fat": 0.4,
       "fiber": 1.6,
       "state": "Crudo",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "mango mediano",
+      "pieceQty": 200,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 200
     },
     {
       "name": "Papaya",
@@ -1204,7 +1401,12 @@
       "fat": 0.3,
       "fiber": 1.7,
       "state": "Cruda",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "taza en cubos",
+      "pieceQty": 140,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 140
     },
     {
       "name": "Arándanos frescos",
@@ -1217,7 +1419,12 @@
       "fat": 0.3,
       "fiber": 2.4,
       "state": "Crudos",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "taza",
+      "pieceQty": 145,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 145
     },
     {
       "name": "Pasas de Corinto",
@@ -1230,7 +1437,12 @@
       "fat": 0.5,
       "fiber": 6.8,
       "state": "Deshidratadas",
-      "source": "USDA; currants"
+      "source": "USDA; currants",
+      "pieceLabel": "cucharada",
+      "pieceQty": 10,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 10
     },
     {
       "name": "Castañas de cajú",
@@ -1243,7 +1455,12 @@
       "fat": 43.9,
       "fiber": 3.3,
       "state": "Crudas o tostadas sin sal",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "castaña",
+      "pieceQty": 1.6,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 1.6
     },
     {
       "name": "Pistachos",
@@ -1256,7 +1473,12 @@
       "fat": 45.3,
       "fiber": 10.6,
       "state": "Sin cáscara",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "pistacho",
+      "pieceQty": 0.6,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 0.6
     },
     {
       "name": "Semillas de sésamo",
@@ -1308,7 +1530,12 @@
       "fat": 42.6,
       "fiber": 10.9,
       "state": "Producto comercial",
-      "source": "USDA; porcentaje de cacao varía"
+      "source": "USDA; porcentaje de cacao varía",
+      "pieceLabel": "cuadrado",
+      "pieceQty": 10,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 10
     },
     {
       "name": "Azúcar mascabo",
@@ -1321,7 +1548,12 @@
       "fat": 0,
       "fiber": 0,
       "state": "Seca",
-      "source": "Estimación; varía por producto"
+      "source": "Estimación; varía por producto",
+      "pieceLabel": "cucharadita",
+      "pieceQty": 4,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 4
     },
     {
       "name": "Cacao amargo en polvo",
@@ -1334,7 +1566,12 @@
       "fat": 13.7,
       "fiber": 37,
       "state": "Sin azúcar",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "cucharada",
+      "pieceQty": 5,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 5
     },
     {
       "name": "Puré de tomate",
@@ -1347,7 +1584,12 @@
       "fat": 0.2,
       "fiber": 1.5,
       "state": "Envasado, sin agregado de azúcar",
-      "source": "USDA; marca varía"
+      "source": "USDA; marca varía",
+      "pieceLabel": "taza",
+      "pieceQty": 245,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 245
     },
     {
       "name": "Champiñones",
@@ -1360,7 +1602,12 @@
       "fat": 0.3,
       "fiber": 1,
       "state": "Crudos",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "champiñón mediano",
+      "pieceQty": 18,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 18
     },
     {
       "name": "Repollo",
@@ -1386,7 +1633,12 @@
       "fat": 0.2,
       "fiber": 2,
       "state": "Cocida",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "remolacha mediana",
+      "pieceQty": 100,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 100
     },
     {
       "name": "Pepino",
@@ -1399,7 +1651,12 @@
       "fat": 0.1,
       "fiber": 0.5,
       "state": "Crudo",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "pepino mediano",
+      "pieceQty": 300,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 300
     },
     {
       "name": "Acelga hervida",
@@ -1412,7 +1669,12 @@
       "fat": 0.1,
       "fiber": 2.1,
       "state": "Cocida y escurrida",
-      "source": "USDA; variedad/preparación"
+      "source": "USDA; variedad/preparación",
+      "pieceLabel": "taza",
+      "pieceQty": 175,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 175
     },
     {
       "name": "Espárragos hervidos",
@@ -1425,7 +1687,12 @@
       "fat": 0.2,
       "fiber": 2,
       "state": "Cocidos",
-      "source": "USDA"
+      "source": "USDA",
+      "pieceLabel": "espárrago",
+      "pieceQty": 16,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 16
     },
     {
       "name": "Zapallo anco al horno",
@@ -1438,7 +1705,12 @@
       "fat": 0.1,
       "fiber": 3.5,
       "state": "Cocido al horno",
-      "source": "USDA; variedad influye"
+      "source": "USDA; variedad influye",
+      "pieceLabel": "taza",
+      "pieceQty": 205,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 205
     },
     {
       "name": "Leche chocolatada",
@@ -1451,7 +1723,12 @@
       "fat": 2.2,
       "fiber": 0,
       "state": "Producto comercial",
-      "source": "USDA; marca y azúcar agregada varían"
+      "source": "USDA; marca y azúcar agregada varían",
+      "pieceLabel": "vaso",
+      "pieceQty": 200,
+      "pieceBaseUnit": "ml",
+      "pieceUnit": "unidad",
+      "pieceWeightG": null
     },
     {
       "name": "Yogur bebible descremado",
@@ -1464,7 +1741,12 @@
       "fat": 0.8,
       "fiber": 0,
       "state": "Producto comercial",
-      "source": "Estimación genérica; verificar rótulo"
+      "source": "Estimación genérica; verificar rótulo",
+      "pieceLabel": "botella individual",
+      "pieceQty": 190,
+      "pieceBaseUnit": "ml",
+      "pieceUnit": "unidad",
+      "pieceWeightG": null
     },
     {
       "name": "Queso ricota entera",
@@ -1490,7 +1772,12 @@
       "fat": 14,
       "fiber": 7,
       "state": "Producto comercial",
-      "source": "Estimación; verificar etiqueta"
+      "source": "Estimación; verificar etiqueta",
+      "pieceLabel": "unidad",
+      "pieceQty": 10,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 10
     },
     {
       "name": "Tortilla de trigo tipo rapidita",
@@ -1503,7 +1790,12 @@
       "fat": 7.5,
       "fiber": 3,
       "state": "Producto comercial",
-      "source": "Estimación genérica; marca varía"
+      "source": "Estimación genérica; marca varía",
+      "pieceLabel": "unidad",
+      "pieceQty": 40,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 40
     },
     {
       "name": "Harina de avena",
@@ -1516,7 +1808,12 @@
       "fat": 9.1,
       "fiber": 6.5,
       "state": "Seca",
-      "source": "USDA; avena molida"
+      "source": "USDA; avena molida",
+      "pieceLabel": "taza",
+      "pieceQty": 90,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 90
     },
     {
       "name": "Arroz parboil seco",
@@ -1629,7 +1926,12 @@
       "fat": 15.3,
       "fiber": 3.3,
       "state": "En conserva, escurridas",
-      "source": "USDA; salmuera y marca varían"
+      "source": "USDA; salmuera y marca varían",
+      "pieceLabel": "aceituna",
+      "pieceQty": 4,
+      "pieceBaseUnit": "g",
+      "pieceUnit": "unidad",
+      "pieceWeightG": 4
     },
     {
       "name": "Aceite de maíz",

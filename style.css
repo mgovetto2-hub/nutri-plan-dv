@@ -2,3 +2,5 @@
 .field{margin:10px 0}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}.field input,.field select{margin:0}.sheet .muted{font-size:11px}
 
 .mealhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.mealhead h3{margin:0}.tiny:disabled{opacity:.35;pointer-events:none}
+
+.foodrow>span:first-child{flex:1;min-width:0}.foodrow small{display:block;color:var(--muted);font-size:10px;margin-top:3px;line-height:1.4}.foodrow .actions{align-items:center;flex-shrink:0}.foodrow .tiny{padding:7px 9px}

@@ -18,3 +18,19 @@
 
 ## Importante sobre los valores
 Los valores son referencias genéricas por 100 g/100 ml de porción comestible. Las equivalencias de unidades son pesos medios aproximados; el peso real cambia por tamaño y marca. Para alimentos comerciales, priorizar el rótulo del producto específico.
+
+
+## v6 - cantidades y unidades en planes
+- Al agregar un alimento se puede elegir gramos/ml o unidad cuando existe equivalencia.
+- La ventana muestra equivalencia de peso y macros en tiempo real.
+- Los alimentos agregados se pueden editar para ajustar cantidades sin eliminarlos.
+- El PDF muestra también la equivalencia de peso para porciones por unidad.
+- Las equivalencias son estimaciones domésticas; validar productos comerciales con su etiqueta.
+
+
+## v6 - cantidades y unidades en planes
+- Elegir gramos/ml o unidad cuando el alimento tiene equivalencia.
+- Mostrar peso equivalente y macros en tiempo real al modificar cantidad.
+- Editar alimentos ya agregados sin eliminarlos.
+- El PDF incluye equivalencia de peso para porciones por unidad.
+- Pesos por unidad estimados; verificar etiquetas de productos comerciales.
