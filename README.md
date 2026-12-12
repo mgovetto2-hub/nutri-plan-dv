@@ -1,18 +1,13 @@
-# NutriPlan DV — PWA offline v2
+# NutriPlan DV — PWA offline v3
 
-Incluye lo de v1 y agrega:
-- Unidad de medida por alimento: gramos, mililitros o unidades.
-- Cantidad de referencia configurable; macros calculados proporcionalmente a esa referencia.
-- Edición del nombre y paciente asociado a un plan.
-- Duplicación de planes para reutilizarlos como plantilla.
-- Datos del profesional configurables e impresos en el PDF.
-- Respaldo JSON que incluye datos del profesional.
+Actualizaciones de esta versión:
+- La interfaz utiliza el término **alumnos** en lugar de pacientes, manteniendo la compatibilidad con los datos locales ya guardados.
+- Al agregar una comida se puede elegir dónde insertarla dentro del plan.
+- Cada comida tiene controles para moverla hacia arriba o hacia abajo; el orden se conserva al guardar y al exportar el PDF.
+- Se mantienen las funciones de v2: unidades y referencias configurables, cálculos nutricionales, duplicación de planes, perfil profesional, PDF y respaldos.
 
-## Probar localmente
-En la carpeta del proyecto ejecutar `python -m http.server 8080` y abrir `http://localhost:8080` en Chrome.
-
-## Instalar en Android
-Se necesita servir los archivos desde HTTPS. Abrir la URL en Chrome Android, elegir Instalar aplicación y abrirla una vez con Internet para cachear los recursos. Luego se puede probar el modo avión.
+## Actualización desde v2
+Subí y reemplazá los archivos del repositorio GitHub por los de esta versión, conservando la carpeta `icons`. Los datos locales existentes se mantienen porque la base de datos conserva el mismo nombre y estructura. Al actualizar el Service Worker se descargan los recursos nuevos.
 
 ## Importante
-Los datos permanecen en el almacenamiento local del navegador. Exportá respaldos regularmente. La exportación PDF utiliza el diálogo de impresión de Chrome (Guardar como PDF). Esta versión debe probarse en el dispositivo real antes de uso profesional habitual.
+Los datos permanecen en el almacenamiento local del navegador. Exportá respaldos periódicamente. La exportación PDF utiliza el diálogo de impresión de Chrome.
