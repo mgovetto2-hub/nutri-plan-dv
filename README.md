@@ -1,13 +1,20 @@
-# NutriPlan DV — PWA offline v3
+# NutriPlan DV v5
 
-Actualizaciones de esta versión:
-- La interfaz utiliza el término **alumnos** en lugar de pacientes, manteniendo la compatibilidad con los datos locales ya guardados.
-- Al agregar una comida se puede elegir dónde insertarla dentro del plan.
-- Cada comida tiene controles para moverla hacia arriba o hacia abajo; el orden se conserva al guardar y al exportar el PDF.
-- Se mantienen las funciones de v2: unidades y referencias configurables, cálculos nutricionales, duplicación de planes, perfil profesional, PDF y respaldos.
+## Novedades
+- Catálogo ampliado a 120 alimentos de consumo habitual en Argentina.
+- Medición opcional por unidad para alimentos con equivalencia comestible definida (por ejemplo, huevo mediano = 50 g sin cáscara, rodaja de pan = 25 g).
+- En la carga de una comida se puede elegir la unidad nutricional base (g/ml) o la unidad de consumo (huevo, rodaja, pote, vaso, etc.).
+- Los cálculos y el PDF convierten automáticamente unidades a su peso/volumen de referencia.
+- Al importar el catálogo, los alimentos existentes no se reemplazan; solamente se completa la equivalencia por unidad cuando faltaba. Se agregan los alimentos nuevos.
+- Se conserva IndexedDB y la estructura de datos de v4. No se borran alumnos, planes ni perfil.
 
-## Actualización desde v2
-Subí y reemplazá los archivos del repositorio GitHub por los de esta versión, conservando la carpeta `icons`. Los datos locales existentes se mantienen porque la base de datos conserva el mismo nombre y estructura. Al actualizar el Service Worker se descargan los recursos nuevos.
+## Actualización
+1. Hacer una copia de seguridad desde NutriPlan DV antes de actualizar.
+2. Reemplazar los archivos de GitHub Pages por los de este ZIP, conservando la carpeta `icons`.
+3. Esperar a que GitHub Pages publique los cambios.
+4. Abrir la aplicación con conexión y recargar. Si sigue apareciendo la versión anterior, cerrar la PWA y volver a abrirla; el service worker usa una caché nueva v5.
+5. En Alimentos > Importar catálogo, seleccionar `catalogo-alimentos-v1.json`.
+6. Confirmar que la lista llegue a 120 alimentos.
 
-## Importante
-Los datos permanecen en el almacenamiento local del navegador. Exportá respaldos periódicamente. La exportación PDF utiliza el diálogo de impresión de Chrome.
+## Importante sobre los valores
+Los valores son referencias genéricas por 100 g/100 ml de porción comestible. Las equivalencias de unidades son pesos medios aproximados; el peso real cambia por tamaño y marca. Para alimentos comerciales, priorizar el rótulo del producto específico.
