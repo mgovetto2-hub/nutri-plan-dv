@@ -34,3 +34,9 @@ Los valores son referencias genéricas por 100 g/100 ml de porción comestible. 
 - Editar alimentos ya agregados sin eliminarlos.
 - El PDF incluye equivalencia de peso para porciones por unidad.
 - Pesos por unidad estimados; verificar etiquetas de productos comerciales.
+
+
+## Versión 7
+- El flujo “Agregar alimento” ahora tiene dos etapas: búsqueda dinámica por nombre y selección de cantidad/unidad.
+- La segunda etapa incluye un botón para volver a la búsqueda sin perder el contexto de la comida.
+- Se conservan IndexedDB, alumnos, planes, equivalencias y funciones de respaldo de la versión anterior.
