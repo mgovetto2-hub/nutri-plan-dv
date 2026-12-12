@@ -7,3 +7,6 @@
 
 /* Buscador de alimentos en dos etapas */
 .food-search-results{display:flex;flex-direction:column;gap:7px;max-height:52vh;overflow:auto;margin-top:8px}.food-search-result{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);text-align:left}.food-search-result b{display:block;font-size:13px}.food-search-result small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.food-search-result>span:last-child{font-size:22px;color:var(--g)}.back-search{border:0;background:var(--pale);color:var(--g);font-weight:700;padding:10px 13px;border-radius:10px;margin:0 0 12px}.selected-food{background:var(--pale);border-radius:12px;padding:12px;margin-bottom:12px}.selected-food small{display:block;font-size:9px;letter-spacing:1px;color:var(--g);font-weight:800;margin-bottom:4px}.selected-food b{font-size:15px}
+
+/* v8 */
+textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:11px;background:white;color:var(--ink);font:inherit;resize:vertical}button{cursor:pointer}.meal .foodrow .actions{flex-wrap:wrap;justify-content:flex-end}.meal .foodrow .tiny{font-size:10px;padding:6px 7px}.sheet article{margin:9px 0}.sheet article p{margin:7px 0 0}.sheet svg{display:block;max-height:150px}.panel p{margin:7px 0}

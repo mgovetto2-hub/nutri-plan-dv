@@ -1,42 +1,22 @@
-# NutriPlan DV v5
+# NutriPlan DV v8
 
-## Novedades
-- Catálogo ampliado a 120 alimentos de consumo habitual en Argentina.
-- Medición opcional por unidad para alimentos con equivalencia comestible definida (por ejemplo, huevo mediano = 50 g sin cáscara, rodaja de pan = 25 g).
-- En la carga de una comida se puede elegir la unidad nutricional base (g/ml) o la unidad de consumo (huevo, rodaja, pote, vaso, etc.).
-- Los cálculos y el PDF convierten automáticamente unidades a su peso/volumen de referencia.
-- Al importar el catálogo, los alimentos existentes no se reemplazan; solamente se completa la equivalencia por unidad cuando faltaba. Se agregan los alimentos nuevos.
-- Se conserva IndexedDB y la estructura de datos de v4. No se borran alumnos, planes ni perfil.
+## Novedades de v8
+1. Resumen nutricional en tiempo real por comida y total del plan, con objetivos diarios configurables.
+2. Reemplazos de alimentos: calcula cantidades aproximadas usando los macros del alimento elegido y muestra alternativas disponibles en el catálogo.
+3. Ficha ampliada del alumno: fecha de nacimiento, sexo opcional para estimación energética, altura, peso, medidas y observaciones. Historial de mediciones con gráfico de evolución del peso.
+4. Plantillas reutilizables: guardar planes completos o comidas individuales y crear un plan nuevo desde una plantilla.
+5. Calculadora de metabolismo basal y gasto energético estimado mediante Mifflin-St Jeor, con factor de actividad seleccionable y macros iniciales editables.
+6. PDF mejorado: ficha del alumno, datos profesionales, objetivos, comidas, cantidades y resumen nutricional.
 
-## Actualización
-1. Hacer una copia de seguridad desde NutriPlan DV antes de actualizar.
-2. Reemplazar los archivos de GitHub Pages por los de este ZIP, conservando la carpeta `icons`.
-3. Esperar a que GitHub Pages publique los cambios.
-4. Abrir la aplicación con conexión y recargar. Si sigue apareciendo la versión anterior, cerrar la PWA y volver a abrirla; el service worker usa una caché nueva v5.
-5. En Alimentos > Importar catálogo, seleccionar `catalogo-alimentos-v1.json`.
-6. Confirmar que la lista llegue a 120 alimentos.
+## Actualización desde v7
+- Antes de actualizar, exportar un respaldo desde Ajustes > Copias de seguridad.
+- Extraer el ZIP y subir el CONTENIDO de la carpeta `nutri_v7` a la raíz del repositorio GitHub Pages, reemplazando los archivos existentes. No subir la carpeta como subdirectorio.
+- Conservar `icons` y los archivos del catálogo.
+- Esperar a que GitHub Pages publique los cambios y abrir la PWA con conexión para que descargue la caché `nutriplan-dv-v8`.
+- Los stores existentes `patients`, `foods` y `plans` se conservan. La actualización agrega `assessments` y `templates` mediante IndexedDB versión 2.
+- Los respaldos v8 incluyen los cinco stores. Se admite restaurar respaldos v7; en ese caso el historial y las plantillas quedan vacíos.
 
-## Importante sobre los valores
-Los valores son referencias genéricas por 100 g/100 ml de porción comestible. Las equivalencias de unidades son pesos medios aproximados; el peso real cambia por tamaño y marca. Para alimentos comerciales, priorizar el rótulo del producto específico.
-
-
-## v6 - cantidades y unidades en planes
-- Al agregar un alimento se puede elegir gramos/ml o unidad cuando existe equivalencia.
-- La ventana muestra equivalencia de peso y macros en tiempo real.
-- Los alimentos agregados se pueden editar para ajustar cantidades sin eliminarlos.
-- El PDF muestra también la equivalencia de peso para porciones por unidad.
-- Las equivalencias son estimaciones domésticas; validar productos comerciales con su etiqueta.
-
-
-## v6 - cantidades y unidades en planes
-- Elegir gramos/ml o unidad cuando el alimento tiene equivalencia.
-- Mostrar peso equivalente y macros en tiempo real al modificar cantidad.
-- Editar alimentos ya agregados sin eliminarlos.
-- El PDF incluye equivalencia de peso para porciones por unidad.
-- Pesos por unidad estimados; verificar etiquetas de productos comerciales.
-
-
-## Versión 7
-- El flujo “Agregar alimento” ahora tiene dos etapas: búsqueda dinámica por nombre y selección de cantidad/unidad.
-- La segunda etapa incluye un botón para volver a la búsqueda sin perder el contexto de la comida.
-- Se conservan IndexedDB, alumnos, planes, equivalencias y funciones de respaldo de la versión anterior.
+## Consideraciones nutricionales
+- Las equivalencias de alimentos son aproximaciones matemáticas basadas en los valores cargados en el catálogo. No son equivalencias clínicas exactas.
+- La calculadora ofrece una estimación, no una prescripción. Revisar el factor de actividad y ajustar según evaluación profesional, evolución y contexto individual.
+- Los datos permanecen en el dispositivo; no hay cuentas, backend ni sincronización. Exportar respaldos periódicos.
